@@ -1,0 +1,17 @@
+# virtual environment / caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# downloaded data and models (re-downloaded automatically; lid.176.bin is 126 MB, too big for GitHub)
+data/
+*.bin
+*.tar.gz
+
+# run artefacts
+run.log
+run.pid
+nohup.out
+LiBS_results/*.tmp

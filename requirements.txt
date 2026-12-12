@@ -1,0 +1,11 @@
+# Install PyTorch with CUDA first (pick the build for your GPU driver at https://pytorch.org):
+#   pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cu121
+# Versions below are the ones used for the reported results.
+transformers==4.46.3      # newer transformers (>=5) needs torch>=2.6
+sentencepiece
+sacrebleu>=2.4,<3
+numpy
+pandas
+matplotlib
+fasttext-wheel            # FastText language ID (prebuilt wheels for Linux/Windows)
+langid                    # fallback language ID, used only if fasttext cannot be installed
